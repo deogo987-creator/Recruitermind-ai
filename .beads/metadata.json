@@ -1,0 +1,8 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "recruitermind_ai_3e6982de",
+  "project_id": "f4bd06c1-91d0-4029-aeb2-5f2edec3e779",
+  "global_dolt_database": "beads_global"
+}
